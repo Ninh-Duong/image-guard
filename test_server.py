@@ -247,6 +247,8 @@ def run_tests():
                     f.write(orig_blocklist)
             except Exception:
                 pass
+        else:
+            Path(blocklist_path).unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

@@ -34,3 +34,5 @@ logs/process/latest_run.json
 logs/process/metrics_summary.json
 !logs/process/README.md
 
+# Runtime blocklist (created by the server on the first banned image)
+blocklist.jsonl

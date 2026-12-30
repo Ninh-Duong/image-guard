@@ -16,6 +16,8 @@ REQUIRED_PACKAGES = [
     ("PIL", "Pillow>=10.0.0"),
     ("onnxruntime", "onnxruntime>=1.16.0"),
 ]
+if sys.platform == "win32":
+    REQUIRED_PACKAGES.append(("tzdata", "tzdata"))  # Windows has no system time zone database
 
 MODEL_URL = "https://huggingface.co/crj/dl-ws/resolve/main/open_nsfw.onnx"
 DEFAULT_MODEL_PATH = Path(__file__).parent / "model.onnx"
